@@ -1,0 +1,247 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout>
+  <div class="container">
+
+    <section class="hero" id="home">
+      <p class="eyebrow">INDEPENDENT RESEARCHER · SOVEREIGN AI ARCHITECT</p>
+
+      <h1>Khalid Al Karch</h1>
+
+      <h2>Research & Architecture</h2>
+
+      <p class="intro">
+        Exploring Sovereign AI, AI Architecture, Digital Sovereignty,
+        AI Governance, and Human-Centered Intelligent Systems.
+      </p>
+
+      <div class="actions">
+        <a class="button" href="#research">Explore Research</a>
+        <a class="button secondary"
+           href="https://orcid.org/0009-0005-4986-9158"
+           target="_blank">
+          ORCID Profile
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Independent Researcher and Sovereign AI Architect at
+        AlKarch Sovereign AI (ASAI), an independent research initiative.
+      </p>
+      <p>
+        My work explores conceptual and architectural approaches
+        to sovereign, human-centered intelligent systems.
+      </p>
+    </section>
+
+    <section id="research">
+      <h2>Research Areas</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Sovereign AI</h3>
+          <p>Independence, control, and sovereignty in intelligent systems.</p>
+        </article>
+
+        <article class="card">
+          <h3>AI Architecture</h3>
+          <p>System architecture, intelligent agents, and memory structures.</p>
+        </article>
+
+        <article class="card">
+          <h3>Digital Sovereignty</h3>
+          <p>Ownership and control of digital environments and systems.</p>
+        </article>
+
+        <article class="card">
+          <h3>AI Governance</h3>
+          <p>Human authority, authorization, accountability, and safety boundaries.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3>SVNEPAI — Unified Agent Architecture</h3>
+          <p>
+            One Agent, Multiple Tasks.
+            A conceptual architectural proposal, not implemented
+            or empirically validated.
+          </p>
+          <a href="https://doi.org/10.5281/zenodo.24480639"
+             target="_blank">View Publication →</a>
+        </article>
+
+        <article class="card">
+          <h3>The Automated Phone (SVNEPAI)</h3>
+          <p>
+            An Architectural Model for Sovereign Virtual-Native
+            Embodied Personal AI.
+          </p>
+          <a href="https://doi.org/10.5281/zenodo.23328604"
+             target="_blank">View Publication →</a>
+        </article>
+
+        <article class="card">
+          <h3>B2AppX — Web Experience Architecture</h3>
+          <p>A conceptual architecture for enhanced web experiences.</p>
+          <a href="https://doi.org/10.5281/zenodo.23093737"
+             target="_blank">View Publication →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects & Initiatives</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3>SVNEPAI</h3>
+          <p>Research into sovereign personal AI architecture.</p>
+          <a href="https://github.com/asaipro/SVNEPAI"
+             target="_blank">GitHub Repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>B2AppX</h3>
+          <p>Web Experience Architecture.</p>
+          <a href="https://github.com/asaipro/B2AppX"
+             target="_blank">GitHub Repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>ASAI</h3>
+          <p>AlKarch Sovereign AI — Independent Research Initiative.</p>
+          <a href="https://alkarchsovereignai.blogspot.com/"
+             target="_blank">Visit ASAI →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="profiles">
+      <h2>Academic & Professional Profiles</h2>
+
+      <div class="profile-links">
+        <a href="https://orcid.org/0009-0005-4986-9158" target="_blank">ORCID</a>
+        <a href="https://github.com/asaipro" target="_blank">GitHub</a>
+        <a href="https://huggingface.co/alkarch-sovereign-ai" target="_blank">Hugging Face</a>
+        <a href="https://synapsesocial.com/papers/6b067b21c8bd96a2635838b7" target="_blank">Synapse</a>
+        <a href="https://ma.linkedin.com/in/khalidalkarch" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        For research discussions and professional collaboration,
+        connect through my academic and professional profiles.
+      </p>
+    </section>
+
+  </div>
+
+  <style>
+    .hero {
+      padding: 100px 0 85px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 13px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.1;
+      margin: 20px 0 10px;
+      letter-spacing: -2px;
+    }
+
+    .hero h2 {
+      color: var(--blue);
+      font-size: 26px;
+      font-weight: 500;
+    }
+
+    .intro {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    section:not(.hero) {
+      padding: 65px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 25px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .button {
+      padding: 12px 22px;
+      border-radius: 7px;
+      background: #1764a5;
+      color: white;
+      font-weight: bold;
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid var(--blue);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 24px;
+      border-radius: 12px;
+      transition: transform .2s, border-color .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--blue);
+    }
+
+    .card h3 {
+      color: var(--blue);
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .profile-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+  </style>
+</BaseLayout>
